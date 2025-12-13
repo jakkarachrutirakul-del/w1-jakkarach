@@ -1,33 +1,35 @@
 import 'package:flutter/material.dart';
 import 'second_page.dart';
 void main() {
-  runApp(const MyApp());
+  runApp( MyApp());
 }
 
 class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+   MyApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: const ProfilePage(),
+      home:  ProfilePage(),
     );
   }
 }
 
 class ProfilePage extends StatelessWidget {
-  const ProfilePage({super.key});
+   ProfilePage({super.key});
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text("ข้อมูลส่วนตัว"),
+        title:  Text("ข้อมูลส่วนตัว",style: TextStyle(fontSize: 30, fontWeight: FontWeight.bold),
+        ),
         centerTitle: true,
       ),
+
       body: Padding(
-        padding: const EdgeInsets.all(20.0),
+        padding:  EdgeInsets.all(20.0),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.center,
           children: [
@@ -37,69 +39,154 @@ class ProfilePage extends StatelessWidget {
               backgroundImage: AssetImage("assets/icons/me.jpg"),
             ),
 
-            const SizedBox(height: 15),
+             SizedBox(height: 15),
 
 
-            const Text(
+             Text(
               "jakkarach ruthirakul",
               style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
             ),
 
-            // อีเมล
-            const Text(
+
+             Text(
               "jakkarach.rutirakul@e-tech.ac.th",
               style: TextStyle(fontSize: 16),
             ),
 
-            const SizedBox(height: 20),
+             SizedBox(height: 20),
 
 
-            const Align(
+             Align(
               alignment: Alignment.centerLeft,
               child: Text(
                 "ข้อมูลส่วนตัว",
-                style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+                style: TextStyle(fontSize: 25, fontWeight: FontWeight.bold),
               ),
             ),
-
-            const SizedBox(height: 10),
+             SizedBox(height: 10),
 
             Row(
               children: [
                 Container(
-                  padding: const EdgeInsets.all(10),
+                  padding: EdgeInsets.all(15),
                   decoration: BoxDecoration(
                     color: Colors.green[100],
                     borderRadius: BorderRadius.circular(8),
                   ),
-                  child: const Icon(Icons.phone, color: Colors.green),
+                  child:  Icon(Icons.phone, color: Colors.green),
                 ),
-                const SizedBox(width: 10),
+                 SizedBox(width: 15),
+
                 Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
-                  children: const [
-                    Text("เบอร์โทรศัพท์"),
-                    Text("081-2563698"),
+
+                  children:  [
+
+                    Text("    "),
+                    Text("เบอร์โทรศัพท์",
+                      style: TextStyle(fontSize: 15, fontWeight: FontWeight.bold),
+                    ),
+                    Text("0944415297"),
+                    Text("    "),
                   ],
                 )
+
+              ],
+            ),
+            Row(
+              children: [
+                Container(
+                  padding:  EdgeInsets.all(15),
+                  decoration: BoxDecoration(
+                    color: Colors.pink[100],
+                    borderRadius: BorderRadius.circular(8),
+                  ),
+                  child:  Icon(Icons.cake, color: Colors.red),
+                ),
+                 SizedBox(width: 10),
+                Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text("    "),
+                    Text("วันเกิด",
+
+                      style: TextStyle(fontSize: 15, fontWeight: FontWeight.bold),
+                    ),
+                    Text("9 ตุลาคท 2548"),
+                    Text("    "),
+                  ],
+                )
+
+              ],
+            ),
+            Row(
+              children: [
+                Container(
+                  padding:  EdgeInsets.all(15),
+                  decoration: BoxDecoration(
+                    color: Colors.purple[200],
+                    borderRadius: BorderRadius.circular(8),
+                  ),
+                  child:  Icon(Icons.location_city, color: Colors.black),
+                ),
+                 SizedBox(width: 10),
+                Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children:  [
+                    Text("    "),
+                    Text("ที่อยู่",
+                      style: TextStyle(fontSize: 15, fontWeight: FontWeight.bold),
+                    ),
+                    Text("ชลบุรี"),
+                    Text("    "),
+                  ],
+                )
+
+              ],
+            ),
+            Row(
+              children: [
+                Container(
+                  padding:  EdgeInsets.all(15),
+                  decoration: BoxDecoration(
+                    color: Colors.cyan[100],
+                    borderRadius: BorderRadius.circular(8),
+                  ),
+                  child:  Icon(Icons.school, color: Colors.blue),
+                ),
+                 SizedBox(width: 10),
+                Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children:  [
+                    Text(""),
+                    Text("การศึกษา",
+                      style: TextStyle(fontSize: 15, fontWeight: FontWeight.bold),
+                    ),
+                    Text("วิทยาลัยเทคโนโลยีภาคตะวันออกอีเทค"),
+                    Text(""),
+                  ],
+                )
+
               ],
             ),
 
-            const SizedBox(height: 30),
+             SizedBox(height: 20),
 
 
             ElevatedButton(
               onPressed: () {
                 Navigator.push(
                   context,
-                  MaterialPageRoute(builder: (context) => const SecondPage()),
+                  MaterialPageRoute(builder: (context) =>  SecondPage()),
                 );
               },
+
               style: ElevatedButton.styleFrom(
-                backgroundColor: Colors.orange,
+                backgroundColor: Colors.blue,
                 foregroundColor: Colors.white,
+                minimumSize: Size(double.infinity,(50))
               ),
-              child: const Text("Go to Second"),
+              child:  Text("Go to Second"),
             ),
           ],
         ),
