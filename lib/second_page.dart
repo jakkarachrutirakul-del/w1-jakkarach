@@ -32,22 +32,30 @@ class SecondPage extends StatelessWidget {
 
                     Column(
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                        crossAxisAlignment: CrossAxisAlignment.start,
+                        crossAxisAlignment: CrossAxisAlignment.center,
 
                         children:  [
 
 
-                          Text("        5",
+                          Text("5",
                             style: TextStyle(fontSize: 15, fontWeight: FontWeight.bold),
                           ),
-                          Text("กำลังติดตาม"),
+                          Text("กำลังติดตาม"
+                          ),
 
                         ],
                     ),
-                    SizedBox(width: 20),
+                    SizedBox(
+                      height: 40,
+                      child: VerticalDivider(
+                        color: Colors.grey,
+                        thickness: 1,
+                      ),
+                    ),
+
                     Column(
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                      crossAxisAlignment: CrossAxisAlignment.start,
+                      crossAxisAlignment: CrossAxisAlignment.center,
 
                       children:  [
 
@@ -58,17 +66,25 @@ class SecondPage extends StatelessWidget {
 
                       ],
                     ),
-                    SizedBox(width: 20),
+
+                    SizedBox(
+                      height: 40, // ความสูงของเส้น
+                      child: VerticalDivider(
+                        color: Colors.grey,
+                        thickness: 1,
+                      ),
+                    ),
                     Column(
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                      crossAxisAlignment: CrossAxisAlignment.start,
+                      crossAxisAlignment: CrossAxisAlignment.center,
 
                       children:  [
 
-                        Text("    329.9 K",
+                        Text("329.9 K",
                           style: TextStyle(fontSize: 15, fontWeight: FontWeight.bold),
                         ),
                         Text("ถูกใจและบันทึก"),
+
                       ],
                     ),
 
@@ -97,31 +113,46 @@ class SecondPage extends StatelessWidget {
                       "l3h7g",
                       style: TextStyle(fontSize: 15,),
                     ),
+                    SizedBox(width: 5),
+                    Icon(Icons.arrow_drop_down,size: 20),
                   ],
 
                 ),
 
                 SizedBox(height: 20),
+                Row(
+                  children: [
 
+                    Expanded(
+                      child: ElevatedButton(
+                        onPressed: () {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(builder: (context) =>  MyApp()),
+                          );
+                        },
+                        style: ElevatedButton.styleFrom(
+                          backgroundColor: Colors.black,
+                          foregroundColor: Colors.white,
+                          minimumSize:  Size(double.infinity, 45),
 
-                  ElevatedButton(
-                    onPressed: () {
-                      Navigator.push(
-                        context,
-                        MaterialPageRoute(builder: (context) => MyApp()),
-                      );
-                    },
-
-                    style: ElevatedButton.styleFrom(
-
-                      backgroundColor: Colors.black,
-                      foregroundColor: Colors.white,
-                      minimumSize: Size(double.infinity,50)
+                        ),
+                        child:  Text(
+                          "ติดตาม",
+                          style: TextStyle(
+                            fontSize: 16,
+                            fontWeight: FontWeight.bold,
+                          ),
+                        ),
+                      ),
                     ),
 
-                    child:  Text("ติดตาม",
-                  style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
-                  ),
+                     SizedBox(width: 10),
+                    Icon(Icons.share, size: 30),
+                  ],
+                ),
+
+
 
     SizedBox(height: 20),
 

@@ -75,24 +75,25 @@ class ProfilePage extends StatelessWidget {
                   ),
                   child:  Icon(Icons.phone, color: Colors.green),
                 ),
-                 SizedBox(width: 15),
+                 SizedBox(width: 10),
 
                 Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
 
                   children:  [
 
-                    Text("    "),
+
                     Text("เบอร์โทรศัพท์",
                       style: TextStyle(fontSize: 15, fontWeight: FontWeight.bold),
                     ),
                     Text("0944415297"),
-                    Text("    "),
+
                   ],
                 )
 
               ],
             ),
+            SizedBox(height: 10),
             Row(
               children: [
                 Container(
@@ -107,18 +108,20 @@ class ProfilePage extends StatelessWidget {
                 Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text("    "),
+
                     Text("วันเกิด",
 
                       style: TextStyle(fontSize: 15, fontWeight: FontWeight.bold),
                     ),
                     Text("9 ตุลาคท 2548"),
-                    Text("    "),
+
                   ],
                 )
 
               ],
             ),
+            SizedBox(height: 10),
+
             Row(
               children: [
                 Container(
@@ -131,19 +134,20 @@ class ProfilePage extends StatelessWidget {
                 ),
                  SizedBox(width: 10),
                 Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
+                  crossAxisAlignment: CrossAxisAlignment.center,
                   children:  [
-                    Text("    "),
+
                     Text("ที่อยู่",
                       style: TextStyle(fontSize: 15, fontWeight: FontWeight.bold),
                     ),
                     Text("ชลบุรี"),
-                    Text("    "),
+
                   ],
                 )
 
               ],
             ),
+            SizedBox(height: 10),
             Row(
               children: [
                 Container(
@@ -158,12 +162,12 @@ class ProfilePage extends StatelessWidget {
                 Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children:  [
-                    Text(""),
+
                     Text("การศึกษา",
                       style: TextStyle(fontSize: 15, fontWeight: FontWeight.bold),
                     ),
                     Text("วิทยาลัยเทคโนโลยีภาคตะวันออกอีเทค"),
-                    Text(""),
+
                   ],
                 )
 
